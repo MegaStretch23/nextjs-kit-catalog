@@ -1,6 +1,6 @@
 # Next.js 15 kit catalog
 
-A catalog of 20 Next.js 15 + Tailwind CSS v4 starter kits. Each kit has four pages (landing, pricing, blog, dashboard shell) and one `DESIGN.md` file that sets its colours, corner radius, font and spacing.
+20 Next.js 15 + Tailwind CSS v4 starter projects that share one layout: landing, pricing, blog (index and post) and a dashboard. What differs from kit to kit is the theme, set by each kit's `DESIGN.md`: colours, corner radius, font and spacing.
 
 The kit files are the paid product. This public repository holds only this README.
 
