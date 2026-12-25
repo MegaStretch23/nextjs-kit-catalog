@@ -4,7 +4,7 @@
 
 The kit files are the paid product. This public repository holds only this README.
 
-**Buy and download:** https://vedovino.gumroad.com/l/swqnne
+**Buy and download:** https://vedovino.gumroad.com/l/swqnne?utm_source=github&utm_medium=readme&utm_campaign=nextjs-kit-catalog
 
 ## Install (after you download the zip)
 
